@@ -35,19 +35,20 @@ wrapper {
 #tabs-1,#tabs-2,#tabs-3,#tabs-4,#tabs-5{
     background-color: rgba(255,255,255,0.50);
 }
-#Tabs1 div p input        {
+input           {
     padding: 10px;
     margin: 10px;
     border-radius: 5px;
     height: 23px;
 }
-#Tabs1 div p select        {
+select           {
     padding: 10px;
 }
 .searchbtn {
     background-color: #0d5ab9;
     border-radius: 20px;
     color: white;
+    height: 44px;
 }
 </style>
 <link href="jQueryAssets/jquery.ui.core.min.css" rel="stylesheet" type="text/css">
@@ -62,8 +63,8 @@ wrapper {
 <wrapper>
   <div id="Tabs1">
     <ul>
-      <li><a href="#tabs-1">Hotels</a></li>
-      <li><a href="#tabs-2">Flights</a></li>
+      <li><a href="#tabs-1">Flights</a></li>
+      <li><a href="#tabs-2">Hotels</a></li>
       <li><a href="#tabs-3">Cars</a></li>
       <li><a href="#tabs-4">Activities</a></li>
       <li><a href="#tabs-5">Cruises</a></li>
@@ -81,16 +82,42 @@ wrapper {
       </select><input type="submit" class="searchbtn" value="Search"></p>
     </div>
     <div id="tabs-2">
-      <p>Content 2</p>
-    </div>
+      <p>
+        <input type="text" placeholder="Where to"> 
+        <input type="date">
+        <input type="text" placeholder="Going to"><input type="date"><select>
+          <option value="0">Number of Travelers</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          </select><input type="submit" class="searchbtn" value="Search">
+      </p>
+	  </div>
     <div id="tabs-3">
-      <p><input type="text" placeholder="Pick Up"><input type="date"><input type="time"><input type="text" placeholder="Return"><input type="date"><input type="time"></p>
+      <p>
+        <input type="text" placeholder="Pick Up">
+        <input type="date"><input type="time"><input type="text" placeholder="Return"><input type="date"><input type="time"><input type="submit" class="searchbtn" value="Search">
+      </p>
     </div>
     <div id="tabs-4">
-      <p>Content 4</p>
+      <p>
+        <input type="text" placeholder="Going to">
+        <input type="date"><input type="date"><input type="submit" class="searchbtn" value="Search">
+      </p>
     </div>
     <div id="tabs-5">
-      <p>Content 5</p>
+      <p>
+        <input type="text" placeholder="Going to">
+        <input type="date"><select>
+          <option value="0" selected="selected">Length of cruise</option>
+          <option value="1">1 week</option>
+          <option value="2">2 weeks</option>
+          <option value="3">3 weeks</option>
+          <option value="4">longer</option>
+          </select><input type="submit" class="searchbtn" value="Search">
+      </p>
     </div>
   </div>
 </wrapper>
